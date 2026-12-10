@@ -19,16 +19,8 @@ Music collection manager for Usenet and BitTorrent users — monitors RSS feeds,
 | **Source** | [https://github.com/Lidarr/Lidarr](https://github.com/Lidarr/Lidarr) |
 | **Website** | [https://lidarr.audio/](https://lidarr.audio/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `develop` | **Develop branch** — Servarr's recommended pre-release channel; includes plugin support (`/system/plugins`) and is more tested than nightly. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
-| `nightly` | **Nightly branch** — bleeding-edge; also has plugin support (`/system/plugins`). One-way DB migrations; back up /config before switching back to release. | Alternative build. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -136,6 +128,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Lidarr** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install lidarr
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -184,6 +184,15 @@ Open `http://<server>:8686` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8686` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `develop` | **Develop branch** — Servarr's recommended pre-release channel; includes plugin support (`/system/plugins`) and is more tested than nightly. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
+| `nightly` | **Nightly branch** — bleeding-edge; also has plugin support (`/system/plugins`). One-way DB migrations; back up /config before switching back to release. | Alternative build. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
