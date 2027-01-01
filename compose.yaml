@@ -3,7 +3,7 @@ name: lidarr
 x-daemonless:
   title: "Lidarr"
   icon: ":material-music:"
-  category: "Media Management"
+  category: "Media Automation"
   description: "Music collection manager for Usenet and BitTorrent users — monitors RSS feeds, grabs, sorts, and renames tracks from your favorite artists."
   upstream_url: "https://github.com/Lidarr/Lidarr"
   web_url: "https://lidarr.audio/"
